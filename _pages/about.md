@@ -7,6 +7,8 @@ redirect_from:
   - /about.html
 ---
 
+{% include base_path %}
+
 I am a first-year PhD candidate in Computer Science at the **Hong Kong University of Science and Technology (HKUST)**, where I am a member of the **HKUST NLP Group** advised by **Professor Junxian He**. I graduated from **Shanghai Jiao Tong University (SJTU)** in June 2024. My research focuses on natural language processing and machine learning.
 
 Research Interests &amp; Skills
@@ -36,11 +38,15 @@ Research Experience
 
 Publications
 ======
-A full list is also available on the [Publications](/publications/) page and on my [Google Scholar profile](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate).
+The same list is available on the [Publications]({{ base_path }}/publications/) page, and my full record can be found on my [Google Scholar profile](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate).
+
+**Preprints**
 
 1. **Junteng Liu**, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. "SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond." *arXiv*, 2025.
 
 2. **Junteng Liu**, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He. "On the Perception Bottleneck of VLMs for Chart Understanding." *arXiv*, 2025.
+
+**Conference Papers**
 
 3. **Junteng Liu**, Shiqi Chen, Yu Cheng, Junxian He. "On the Universal Truthfulness Hyperplane Inside LLMs." *EMNLP*, 2024.
 
